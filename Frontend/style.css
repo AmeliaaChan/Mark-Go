@@ -1,0 +1,32 @@
+/* 自定义极简动画 */
+@keyframes pulse-slow {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 1; }
+}
+.animate-pulse-slow {
+    animation: pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* 核心灵魂：毛玻璃效果 */
+.glass-panel {
+    background: rgba(25, 25, 35, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* 控制台按钮样式 */
+.dev-btn {
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    font-size: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    text-align: left;
+    transition: all 0.2s;
+}
+.dev-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}

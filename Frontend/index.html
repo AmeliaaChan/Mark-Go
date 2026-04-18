@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mark&Go</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900 flex justify-center items-center h-screen overflow-hidden">
+
+    <div id="mobile-container" class="relative w-full max-w-md h-full sm:h-[850px] sm:rounded-[3rem] overflow-hidden bg-black shadow-2xl sm:border-[8px] border-gray-800">
+        
+        <div class="absolute inset-0 bg-gradient-to-br from-indigo-900 via-purple-900 to-black animate-pulse-slow">
+            <div class="absolute bottom-32 right-4 flex flex-col gap-6 text-white text-3xl">
+                <span>❤️</span><span>💬</span><span>⭐</span><span>↗️</span>
+            </div>
+        </div>
+
+        <div id="ai-card" class="absolute bottom-[-100%] left-0 w-full p-4 transition-all duration-500 ease-out z-50">
+            <div class="glass-panel p-6 rounded-3xl text-white">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="text-xl">✨</span>
+                    <h3 class="text-sm font-bold text-blue-200 tracking-wider">Mark&Go</h3>
+                </div>
+                
+                <p id="card-copy" class="text-lg font-medium leading-relaxed mb-5">
+                    "数据加载中..."
+                </p>
+
+                <div id="action-plan" class="bg-white/10 rounded-2xl p-4 hidden">
+                    <h4 id="action-title" class="font-bold mb-2 text-yellow-300">行动标题</h4>
+                    <ul id="action-items" class="text-sm space-y-2 mb-4 text-gray-200">
+                        </ul>
+                    <button id="action-btn" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-bold py-3 rounded-xl active:scale-95 transition-transform shadow-lg">
+                        立刻行动
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute top-10 left-4 z-40">
+            <button onclick="toggleDevTools()" class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs text-white border border-white/30">
+                ⚙️ 演示控制台
+            </button>
+            <div id="dev-tools" class="mt-2 flex flex-col gap-2 hidden">
+                <button onclick="triggerScenario('18:00', 'Friday', '距离老李家烤肉2.1km', '下班疲惫')" class="dev-btn">🍺 场景1：周五烤肉</button>
+                <button onclick="triggerScenario('10:00', 'Saturday', '热门商圈', '周末想出片')" class="dev-btn">📸 场景2：春日出片</button>
+                <button onclick="triggerScenario('23:30', 'Wednesday', '家里卧室', '深夜网抑云焦虑')" class="dev-btn">📖 场景3：深夜学习</button>
+                <button onclick="triggerScenario('11:00', 'Sunday', '小区内', '周末宅家')" class="dev-btn">🍳 场景4：复刻美食</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

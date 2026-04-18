@@ -1,0 +1,33 @@
+{
+  "user_id": "cyber_echo_demo_user",
+  "favorites": [
+    {
+      "id": "v1",
+      "category": "local_life",
+      "poi_name": "水牛奶皇后糖水铺",
+      "distance_km": 1.2,
+      "tags": ["甜品", "老字号", "免排队", "犒劳自己"]
+    },
+    {
+      "id": "v2",
+      "category": "travel",
+      "title": "港迪周末一条龙攻略",
+      "content": ["元气妆教程", "乐园穿搭指南", "出片机位大全", "游玩顺序避坑"],
+      "tags": ["周末", "出片", "迪士尼", "游玩"]
+    },
+    {
+      "id": "v3",
+      "category": "knowledge",
+      "title": "面试高效谈薪技巧",
+      "duration_min": 5,
+      "tags": ["自我提升", "职场", "干货", "缓解焦虑", "跳槽"]
+    },
+    {
+      "id": "v4",
+      "category": "recipe",
+      "title": "固体杨枝甘露复刻",
+      "ingredients": ["芒果", "椰奶", "白凉粉"],
+      "tags": ["周末", "宅家", "甜点", "自制", "极简材料"]
+    }
+  ]
+}
